@@ -1,0 +1,122 @@
+/* === Drawer + overlay === */
+.drawer-overlay {
+  position: fixed;
+  inset: 0;
+  background: var(--color-overlay);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity var(--transition-base);
+  z-index: calc(var(--z-modal) + 19);
+}
+
+.drawer-overlay.is-active {
+  opacity: 1;
+  visibility: visible;
+}
+
+.nav-drawer {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: min(80vw, 360px);
+  height: 100vh;
+  background: var(--color-secondary);
+  box-shadow: -4px 0 14px rgba(0, 0, 0, 0.1);
+  transform: translateX(100%);
+  transition: transform var(--transition-base);
+  z-index: calc(var(--z-modal) + 20);
+  display: flex;
+  flex-direction: column;
+  padding: 1rem;
+}
+
+.nav-drawer.is-open {
+  transform: translateX(0);
+}
+
+.nav-drawer__header {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.drawer-close {
+  border: none;
+  background: transparent;
+  font-size: 1.5rem;
+  color: var(--color-text);
+  cursor: pointer;
+  padding: 0.25rem;
+  transition: color var(--transition-base), transform var(--transition-base);
+}
+
+.drawer-close:hover,
+.drawer-close:focus-visible {
+  color: var(--color-primary);
+  transform: translateY(-1px);
+}
+
+.drawer-links {
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.drawer-links li + li {
+  border-top: 1px solid var(--color-border);
+}
+
+.drawer-links a {
+  display: block;
+  padding: 1rem 0;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-text);
+  transition: color var(--transition-base), transform var(--transition-base);
+}
+
+.drawer-links a:hover,
+.drawer-links a:focus-visible {
+  color: var(--color-primary);
+  transform: translateX(2px);
+}
+
+.drawer-links a:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+@media (max-width: 767px) {
+  .nav-drawer {
+    width: min(76vw, 300px);
+    padding: 0.75rem;
+  }
+
+  .drawer-close {
+    display: none;
+  }
+
+  .drawer-links {
+    margin-top: 0;
+  }
+
+  .drawer-links a {
+    padding: 0.78rem 0;
+    font-size: 0.84rem;
+    letter-spacing: 0.06em;
+  }
+}
+
+@media (max-width: 360px) {
+  .nav-drawer {
+    width: min(82vw, 270px);
+    padding: 0.65rem;
+  }
+
+  .drawer-links a {
+    padding: 0.68rem 0;
+    font-size: 0.76rem;
+  }
+}

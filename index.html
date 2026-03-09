@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <title>Projeto KB</title>
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;500;700&family=Open+Sans:wght@400;500;600;700&family=Titan+One&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/ninja-carousel.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="announcement-bar" role="status" aria-live="polite">
+      <p class="announcement-bar__text">
+        ATENÇÃO! DESCONTOS E CUPONS PROMOCIONAIS SÓ PODEM SER OBTIDOS EM NOSSOS CANAIS OFICIAIS.
+      </p>
+    </div>
+
+    <div class="navbar">
+      <div class="container navbar__inner">
+        <div class="navbar__start">
+          <a href="#main-content" class="brand" aria-label="King Burger">
+            <span class="brand__icon" aria-hidden="true">🍔</span>
+            <span class="brand__name">
+              <span class="brand__king">KING</span>
+              <span class="brand__burger">BURGER</span>
+            </span>
+          </a>
+        </div>
+
+        <div class="navbar__center">
+          <ul class="nav-links" role="menubar">
+            <li role="none"><a role="menuitem" href="#nosso-menu">MENU</a></li>
+            <li role="none"><a role="menuitem" href="#mais-promocoes">PROMOÇÕES</a></li>
+            <li role="none"><a role="menuitem" href="#kids-menu">KIDS MENU</a></li>
+            <li role="none"><a role="menuitem" href="#app">APP</a></li>
+          </ul>
+        </div>
+
+        <div class="navbar__right">
+          <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav-drawer">
+            <span class="menu-toggle__icon" aria-hidden="true">
+              <span class="menu-toggle__line"></span>
+              <span class="menu-toggle__line"></span>
+              <span class="menu-toggle__line"></span>
+            </span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="drawer-overlay" hidden></div>
+  <aside id="nav-drawer" class="nav-drawer" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="nav-drawer__header">
+      <button class="drawer-close" type="button" aria-label="Fechar menu">
+        <span aria-hidden="true">✕</span>
+      </button>
+    </div>
+    <nav class="nav-drawer__nav" aria-label="Navegação principal">
+      <ul class="drawer-links">
+        <li><a href="#nosso-menu">MENU</a></li>
+        <li><a href="#mais-promocoes">PROMOÇÕES</a></li>
+        <li><a href="#kids-menu">KIDS MENU</a></li>
+        <li><a href="#app">APP</a></li>
+      </ul>
+    </nav>
+  </aside>
+
+  <main id="main-content" role="main">
+    <section class="hero-banner hero-banner--cinematic" aria-label="Hero banner">
+      <div class="hero-banner__content kero-kb__content">
+        <div class="hero-banner__badge">NOVA PROMOÇÃO</div>
+
+        <h1 class="hero-banner__title">
+          <span class="hero-banner__title--green">KB NINJA</span>
+          <br />
+          <span class="hero-banner__title--white">CHEGOU!</span>
+        </h1>
+
+        <p class="hero-banner__subtitle">
+          Nosso novo combo especial com brinde exclusivo das
+          <strong>Tartarugas Ninja</strong>!
+        </p>
+
+        <a class="hero-banner__cta" href="#nosso-menu">
+          Quero Meu Combo!
+        </a>
+      </div>
+
+      <div class="hero-banner__image hero-kb-ninja__media" aria-hidden="true">
+        <img src="public/images/hero-burguer-gif.gif" alt="Hambúrguer com coroa" />
+      </div>
+
+      <div class="hero-banner__scroll" aria-hidden="true">
+        <span>Confira mais</span>
+        <span class="hero-banner__scroll-icon">↓</span>
+      </div>
+    </section>
+
+    <section class="product-showcase" aria-label="The Kings Bacon">
+      <header class="product-showcase__header">
+        <h2 class="product-showcase__title">The Kings</h2>
+        <p class="product-showcase__subtitle">Bacon</p>
+      </header>
+
+      <div class="product-showcase__grid">
+        <article class="product-card" data-product-reveal>
+          <p class="product-card__label">King Bacon</p>
+          <div class="product-card__image">
+            <img 
+              src="public/images/the-king-bacon-hamb2.png" 
+              alt="King Bacon - hambúrguer clássico com bacon crocante" 
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+        </article>
+
+        <article class="product-card product-card--featured" data-product-reveal>
+          <p class="product-card__label">King Bacon Duplo</p>
+          <div class="product-card__badge" aria-label="Mais vendido" role="img"></div>
+          <div class="product-card__image">
+            <img 
+              src="public/images/the-king-bacon-hamb1.png" 
+              alt="King Bacon Duplo - hambúrguer duplo com bacon extra" 
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+        </article>
+
+        <article class="product-card" data-product-reveal>
+          <p class="product-card__label">The King Bacon</p>
+          <div class="product-card__image">
+            <img 
+              src="public/images/the-king-bacon-bacon.png" 
+              alt="The King Bacon - o rei do bacon com ingredientes premium" 
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+        </article>
+      </div>
+
+    </section>
+
+    <section id="mais-promocoes" class="promo-banner" data-promo-motion="suave" aria-label="Oferta especial King em Dobro">
+      <div class="promo-banner__inner">
+        <div class="promo-banner__left">
+          <h2 class="promo-banner__title">King em Dobro</h2>
+
+          <div class="promo-banner__line" aria-hidden="true">
+            <span class="promo-banner__number">0</span>
+            <div class="promo-banner__label-stack">
+              <span class="promo-banner__label-top">Burgers</span>
+              <span class="promo-banner__label-bottom">A partir de</span>
+            </div>
+          </div>
+
+          <p class="sr-only">2 burgers a partir de 25 reais e 90 centavos.</p>
+
+          <div class="promo-banner__price" aria-hidden="true">
+            <span class="promo-banner__price-symbol">R$</span>
+            <span class="promo-banner__price-amount">0</span>
+            <span class="promo-banner__price-cents">,90</span>
+          </div>
+
+          <p class="promo-banner__disclaimer">
+            Os preços promocionais são válidos por tempo indeterminado.
+            Confira as unidades participantes. Imagens meramente ilustrativas.
+          </p>
+        </div>
+
+        <aside class="promo-banner__card" aria-label="Opções de hambúrgueres da promoção">
+          <h3 class="promo-banner__card-title">Escolha entre:</h3>
+
+          <div class="promo-banner__options">
+            <article class="promo-banner__option">
+              <img 
+                src="public/images/king-em-dobro-1.png" 
+                alt="Chicken Duplo" 
+                loading="lazy" 
+                decoding="async" 
+              />
+              <p class="promo-banner__option-label">Chicken<br />Duplo</p>
+            </article>
+
+            <article class="promo-banner__option">
+              <img 
+                src="public/images/king-em-dobro-2.png" 
+                alt="Stacker Duplo Bacon" 
+                loading="lazy" 
+                decoding="async" 
+              />
+              <p class="promo-banner__option-label">Stacker<br />Duplo Bacon</p>
+            </article>
+
+            <article class="promo-banner__option">
+              <img 
+                src="public/images/king-em-dobro-3.png" 
+                alt="Rodeio Duplo" 
+                loading="lazy" 
+                decoding="async" 
+              />
+              <p class="promo-banner__option-label">Rodeio<br />Duplo</p>
+            </article>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="ingredients-section" aria-label="Ingredientes Premium">
+      <header class="ingredients-section__header">
+        <h2 class="ingredients-section__title">Ingredientes Premium</h2>
+        <p class="ingredients-section__subtitle">
+          Selecionamos apenas os melhores ingredientes para garantir o sabor inigualável
+        </p>
+      </header>
+
+      <div class="ingredients-section__carousel-indicator" aria-hidden="true"></div>
+
+      <div class="ingredients-section__grid">
+        <article class="ingredient-card ingredient-card--1">
+          <img 
+            src="public/images/ingrediente-1.png" 
+            alt="" 
+            class="ingredient-card__icon" 
+            aria-hidden="true"
+            loading="lazy"
+          />
+          <h3 class="ingredient-card__name">Carne Premium</h3>
+          <p class="ingredient-card__description">100% Angus</p>
+        </article>
+
+        <article class="ingredient-card ingredient-card--2">
+          <img 
+            src="public/images/ingrediente-2.png" 
+            alt="" 
+            class="ingredient-card__icon" 
+            aria-hidden="true"
+            loading="lazy"
+          />
+          <h3 class="ingredient-card__name">Bacon Crocante</h3>
+          <p class="ingredient-card__description">Temperado artesanalmente</p>
+        </article>
+
+        <article class="ingredient-card ingredient-card--3">
+          <img 
+            src="public/images/ingrediente-3.png" 
+            alt="" 
+            class="ingredient-card__icon" 
+            aria-hidden="true"
+            loading="lazy"
+          />
+          <h3 class="ingredient-card__name">Queijo Derretido</h3>
+          <p class="ingredient-card__description">Cheddar especial</p>
+        </article>
+
+        <article class="ingredient-card ingredient-card--4">
+          <img 
+            src="public/images/ingrediente-4.png" 
+            alt="" 
+            class="ingredient-card__icon" 
+            aria-hidden="true"
+            loading="lazy"
+          />
+          <h3 class="ingredient-card__name">Pão Artesanal</h3>
+          <p class="ingredient-card__description">Assado diariamente</p>
+        </article>
+
+        <article class="ingredient-card ingredient-card--5">
+          <img 
+            src="public/images/ingrediente-5.png" 
+            alt="" 
+            class="ingredient-card__icon" 
+            aria-hidden="true"
+            loading="lazy"
+          />
+          <h3 class="ingredient-card__name">Alface Fresca</h3>
+          <p class="ingredient-card__description">Crocante e selecionada</p>
+        </article>
+
+        <article class="ingredient-card ingredient-card--6">
+          <img 
+            src="public/images/ingrediente-6.png" 
+            alt="" 
+            class="ingredient-card__icon" 
+            aria-hidden="true"
+            loading="lazy"
+          />
+          <h3 class="ingredient-card__name">Tomate Selecionado</h3>
+          <p class="ingredient-card__description">Fresco e suculento</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="hmm-section" aria-label="Destaque — Crispy Chicken Nuggets">
+      <header class="hmm-section__header" data-hmm-reveal>
+        <h2 class="hmm-section__title">Hmmmm</h2>
+        <p class="hmm-section__subtitle">Saboroso em cada detalhe</p>
+      </header>
+
+      <div class="hmm-section__content">
+        <div class="hmm-section__image-container" data-hmm-reveal>
+          <img 
+            src="public/images/hmm-chicken-nuggets.png" 
+            alt="Crispy Chicken Nuggets — frango crocante selecionado" 
+            class="hmm-section__image"
+            loading="lazy"
+            decoding="async"
+          />
+        </div>
+
+        <div class="hmm-section__info" data-hmm-reveal>
+          <h3 class="hmm-section__product-name">Crispy Chicken Nuggets</h3>
+
+          <div class="hmm-section__description-block">
+            <div class="hmm-section__description-icon" aria-hidden="true"></div>
+            <p class="hmm-section__description-text">
+              Crocantes por fora, suculentos por dentro. Nossos nuggets são feitos com peito de frango selecionado e temperados com nossa receita especial.
+            </p>
+          </div>
+
+          <div class="hmm-section__attributes">
+            <article class="hmm-section__attribute" data-hmm-reveal>
+              <span class="hmm-section__attribute-icon">🌶️</span>
+              <h4 class="hmm-section__attribute-title">Tempero Especial</h4>
+              <p class="hmm-section__attribute-description">Nossa receita secreta</p>
+            </article>
+
+            <article class="hmm-section__attribute" data-hmm-reveal>
+              <span class="hmm-section__attribute-icon">🔥</span>
+              <h4 class="hmm-section__attribute-title">Crocante Perfeito</h4>
+              <p class="hmm-section__attribute-description">Frito na hora</p>
+            </article>
+
+            <article class="hmm-section__attribute" data-hmm-reveal>
+              <span class="hmm-section__attribute-icon">✨</span>
+              <h4 class="hmm-section__attribute-title">100% Frango</h4>
+              <p class="hmm-section__attribute-description">Ingredientes premium</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="kids-menu" class="ninja-carousel" aria-label="Hero Banner Promocional Kids Menu">
+      <button class="ninja-carousel__nav ninja-carousel__nav--prev" type="button" aria-label="Slide anterior" data-ninja-prev>
+        <span aria-hidden="true">&#8249;</span>
+      </button>
+
+      <button class="ninja-carousel__nav ninja-carousel__nav--next" type="button" aria-label="Próximo slide" data-ninja-next>
+        <span aria-hidden="true">&#8250;</span>
+      </button>
+
+      <div class="ninja-carousel__texture" aria-hidden="true"></div>
+      <div class="ninja-carousel__blob" aria-hidden="true"></div>
+
+      <div class="ninja-carousel__content">
+        <div class="ninja-carousel__text-col">
+          <span class="ninja-carousel__badge">Kids Menu</span>
+
+          <h2 class="ninja-carousel__title">
+            <span>O Poder Ninja</span>
+            <span>Chegou ao KB</span>
+          </h2>
+
+          <p class="ninja-carousel__description">
+            Peça seu King Jr. e colecione os brinquedos da
+            <strong>Tartarugas Ninja</strong>!
+          </p>
+
+          <div class="ninja-carousel__actions">
+            <a class="ninja-carousel__cta-primary" href="#kids-menu">Quero Meu King Jr.</a>
+          </div>
+
+          <div class="ninja-carousel__collector">
+            <span class="ninja-carousel__collector-icon" aria-hidden="true">★</span>
+            <span class="ninja-carousel__collector-text">4 brinquedos para colecionar</span>
+          </div>
+        </div>
+
+        <div class="ninja-carousel__media-col">
+          <div class="ninja-carousel__track" data-ninja-track>
+            <figure class="ninja-carousel__slide" data-ninja-slide>
+              <img src="public/images/ninja-01.png" data-animated-sources="public/images/ninja-01-animado.webp, public/images/ninja-01-animado.gif" alt="Colecao com quatro personagens das Tartarugas Ninja" loading="lazy" decoding="async" />
+            </figure>
+            <figure class="ninja-carousel__slide" data-ninja-slide>
+              <img src="public/images/ninja-02.png" data-animated-sources="public/images/ninja-02-animado.webp, public/images/ninja-02-animado.gif" alt="Personagem ninja da promocao Kids Menu" loading="lazy" decoding="async" />
+            </figure>
+            <figure class="ninja-carousel__slide" data-ninja-slide>
+              <img src="public/images/ninja-03.png" data-animated-sources="public/images/ninja-03-animado.webp, public/images/ninja-03-animado.gif" alt="Brinquedos das Tartarugas Ninja para colecao" loading="lazy" decoding="async" />
+            </figure>
+          </div>
+
+          <div class="ninja-carousel__dots" role="tablist" aria-label="Indicadores de slide" data-ninja-dots>
+            <button type="button" class="ninja-carousel__dot is-active" role="tab" aria-selected="true" aria-label="Slide 1" data-ninja-dot="0"></button>
+            <button type="button" class="ninja-carousel__dot" role="tab" aria-selected="false" aria-label="Slide 2" data-ninja-dot="1"></button>
+            <button type="button" class="ninja-carousel__dot" role="tab" aria-selected="false" aria-label="Slide 3" data-ninja-dot="2"></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- Seção: Nosso Menu — Cardápio Interativo     -->
+    <!-- ============================================ -->
+    <section class="menu-section" id="nosso-menu" aria-labelledby="menu-title">
+      <div class="menu-section__container">
+        <!-- Cabeçalho -->
+        <header class="menu-section__header">
+          <h2 id="menu-title" class="menu-section__title">NOSSO MENU</h2>
+          <p class="menu-section__subtitle">Explore nossos deliciosos produtos</p>
+        </header>
+
+        <!-- Filtros -->
+        <nav class="menu-filters" role="tablist" aria-label="Filtrar produtos por categoria">
+          <button 
+            type="button" 
+            class="menu-filter menu-filter--active" 
+            role="tab" 
+            aria-selected="true"
+            data-category="todos"
+          >
+            TODOS
+          </button>
+          <button 
+            type="button" 
+            class="menu-filter" 
+            role="tab" 
+            aria-selected="false"
+            data-category="burgers"
+          >
+            BURGERS
+          </button>
+          <button 
+            type="button" 
+            class="menu-filter" 
+            role="tab" 
+            aria-selected="false"
+            data-category="bebidas"
+          >
+            BEBIDAS
+          </button>
+          <button 
+            type="button" 
+            class="menu-filter" 
+            role="tab" 
+            aria-selected="false"
+            data-category="acompanhamentos"
+          >
+            ACOMPANHAMENTOS
+          </button>
+        </nav>
+
+        <!-- Grid de produtos com flip cards -->
+        <div class="menu-grid">
+          <!-- Card 1: King Bacon (com flip) -->
+          <article class="menu-card" data-category="burgers">
+            <div class="menu-card__inner">
+              <!-- Frente do card -->
+              <div class="menu-card__front">
+                <img 
+                  src="public/images/the-king-bacon-hamb1.png" 
+                  alt="King Bacon"
+                  class="menu-card__image"
+                  loading="lazy"
+                />
+                <h3 class="menu-card__name">King Bacon</h3>
+              </div>
+              <!-- Verso do card -->
+              <div class="menu-card__back">
+                <h3 class="menu-card__name-back">King Bacon</h3>
+                <p class="menu-card__description">
+                  Dois hambúrgueres, queijo duplo e bacon crocante
+                </p>
+                <p class="menu-card__price">R$ 38,90</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2: King Duplo (com flip) -->
+          <article class="menu-card" data-category="burgers">
+            <div class="menu-card__inner">
+              <div class="menu-card__front">
+                <img 
+                  src="public/images/menu-king-duplo.png" 
+                  alt="King Duplo"
+                  class="menu-card__image"
+                  loading="lazy"
+                />
+                <h3 class="menu-card__name">King Duplo</h3>
+              </div>
+              <div class="menu-card__back">
+                <h3 class="menu-card__name-back">King Duplo</h3>
+                <p class="menu-card__description">
+                  Dois hambúrgueres, queijo, alface, tomate e molho especial
+                </p>
+                <p class="menu-card__price">R$ 32,90</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 3: Refrigerante (com flip) -->
+          <article class="menu-card" data-category="bebidas">
+            <div class="menu-card__inner">
+              <div class="menu-card__front">
+                <img 
+                  src="public/images/menu-refrigerante.png" 
+                  alt="Refrigerante"
+                  class="menu-card__image"
+                  loading="lazy"
+                />
+                <h3 class="menu-card__name">Refrigerante</h3>
+              </div>
+              <div class="menu-card__back">
+                <h3 class="menu-card__name-back">Refrigerante</h3>
+                <p class="menu-card__description">
+                  Coca-Cola, Pepsi ou Guaraná gelado
+                </p>
+                <p class="menu-card__price">R$ 8,90</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 4: Bacon (com flip) -->
+          <article class="menu-card" data-category="acompanhamentos">
+            <div class="menu-card__inner">
+              <div class="menu-card__front">
+                <img 
+                  src="public/images/menu-bacon.png" 
+                  alt="Bacon"
+                  class="menu-card__image"
+                  loading="lazy"
+                />
+                <h3 class="menu-card__name">Bacon</h3>
+              </div>
+              <div class="menu-card__back">
+                <h3 class="menu-card__name-back">Bacon</h3>
+                <p class="menu-card__description">
+                  Bacon crocante e saboroso
+                </p>
+                <p class="menu-card__price">R$ 14,90</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 5: King Chicken (com flip) -->
+          <article class="menu-card" data-category="burgers">
+            <div class="menu-card__inner">
+              <div class="menu-card__front">
+                <img 
+                  src="public/images/menu-king-chicken.png" 
+                  alt="King Chicken"
+                  class="menu-card__image"
+                  loading="lazy"
+                />
+                <h3 class="menu-card__name">King Chicken</h3>
+              </div>
+              <div class="menu-card__back">
+                <h3 class="menu-card__name-back">King Chicken</h3>
+                <p class="menu-card__description">
+                  Frango crocante com molho especial e alface
+                </p>
+                <p class="menu-card__price">R$ 22,90</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 6: Batata Frita (com flip) -->
+          <article class="menu-card" data-category="acompanhamentos">
+            <div class="menu-card__inner">
+              <div class="menu-card__front">
+                <img 
+                  src="public/images/menu-batata-frita.png" 
+                  alt="Batata Frita"
+                  class="menu-card__image"
+                  loading="lazy"
+                />
+                <h3 class="menu-card__name">Batata Frita</h3>
+              </div>
+              <div class="menu-card__back">
+                <h3 class="menu-card__name-back">Batata Frita</h3>
+                <p class="menu-card__description">
+                  Batatas douradas e crocantes
+                </p>
+                <p class="menu-card__price">R$ 12,90</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" aria-labelledby="app-download-title">
+    <section id="app" class="app-download" aria-label="Baixe o aplicativo King Burger">
+      <div class="app-download__inner">
+        <figure class="app-download__phone-wrap" aria-hidden="true">
+          <img
+            src="public/images/app.png"
+            alt=""
+            class="app-download__phone-image"
+            loading="lazy"
+            decoding="async"
+          />
+        </figure>
+
+        <div class="app-download__content">
+          <h2 id="app-download-title" class="app-download__headline" data-app-phrase>
+            Baixe nosso App e tenha o King Burger na palma da sua mao!
+          </h2>
+        </div>
+      </div>
+    </section>
+
+    <section class="footer-bottom" aria-label="Informações do rodapé">
+      <div class="footer-bottom__logo" aria-label="King Burger">
+        <span class="footer-bottom__logo-icon" aria-hidden="true">🍴</span>
+        <span class="footer-bottom__logo-text">KING BURGER</span>
+      </div>
+
+      <a href="#app" class="footer-bottom__app-link">APP KB</a>
+
+      <div class="footer-bottom__social" aria-label="Redes sociais">
+        <a href="#main-content" class="footer-bottom__social-btn" aria-label="Instagram">
+          <span aria-hidden="true">📷</span>
+        </a>
+        <a href="#main-content" class="footer-bottom__social-btn" aria-label="Compartilhar">
+          <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+
+      <p class="footer-bottom__disclaimer">
+        Sujeito à disponibilidade em estoque. Imagens meramente ilustrativas. TM & © 2024 King Burger Company LLC. Usado sob licença. Todos os direitos reservados.
+      </p>
+    </section>
+  </footer>
+
+  <script src="js/menu.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
